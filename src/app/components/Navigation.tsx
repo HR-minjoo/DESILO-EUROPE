@@ -138,8 +138,8 @@ export function Navigation() {
           <a
             href={
               lang === "fr"
-                ? "https://walla.my/v/IRvaXDzwyjpQ80jCRtSV"
-                : "https://walla.my/survey/Z5EK7K3Kx5ukoOeZtzO0"
+                ? "https://walla.my/v/iHsmF8Lwne87py6TKDSx"
+                : "https://walla.my/v/qHDyuBysWqTrQLbIjFCD"
             }
             target="_blank"
             rel="noopener noreferrer"
@@ -193,8 +193,8 @@ export function Navigation() {
             <a
               href={
                 lang === "fr"
-                  ? "https://walla.my/v/IRvaXDzwyjpQ80jCRtSV"
-                  : "https://walla.my/survey/Z5EK7K3Kx5ukoOeZtzO0"
+                  ? "https://walla.my/v/iHsmF8Lwne87py6TKDSx"
+                  : "https://walla.my/v/qHDyuBysWqTrQLbIjFCD"
               }
               target="_blank"
               rel="noopener noreferrer"

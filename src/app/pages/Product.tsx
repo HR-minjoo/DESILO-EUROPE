@@ -310,7 +310,7 @@ function Hero() {
         <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.36 }}
           className="flex flex-wrap justify-center gap-4">
-          <a href={lang === 'fr' ? "https://walla.my/v/IRvaXDzwyjpQ80jCRtSV" : "https://walla.my/survey/Z5EK7K3Kx5ukoOeZtzO0"} target="_blank" rel="noopener noreferrer"
+          <a href={lang === 'fr' ? "https://walla.my/v/iHsmF8Lwne87py6TKDSx" : "https://walla.my/v/qHDyuBysWqTrQLbIjFCD"} target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-2.5 text-sm font-medium rounded-sm transition-all"
             style={{ background: C.accent, color: C.navy }}
             onMouseEnter={e => { e.currentTarget.style.background = C.accentLight; }}
@@ -521,7 +521,7 @@ export default function Product() {
                 {t.product.bottomCta.h2}
               </h2>
 
-              <a href={lang === 'fr' ? "https://walla.my/v/IRvaXDzwyjpQ80jCRtSV" : "https://walla.my/survey/Z5EK7K3Kx5ukoOeZtzO0"} target="_blank" rel="noopener noreferrer"
+              <a href={lang === 'fr' ? "https://walla.my/v/iHsmF8Lwne87py6TKDSx" : "https://walla.my/v/qHDyuBysWqTrQLbIjFCD"} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-9 py-4 text-base font-medium rounded-sm transition-all"
                 style={{ background: C.accent, color: C.navy }}
                 onMouseEnter={e => (e.currentTarget.style.background = C.accentLight)}
