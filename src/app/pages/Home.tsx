@@ -263,7 +263,7 @@ function Hero() {
           initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
           className="flex flex-wrap gap-3">
-          <a href={lang === 'fr' ? "https://walla.my/v/IRvaXDzwyjpQ80jCRtSV" : "https://walla.my/survey/Z5EK7K3Kx5ukoOeZtzO0"} target="_blank" rel="noopener noreferrer"
+          <a href={lang === 'fr' ? "https://walla.my/v/iHsmF8Lwne87py6TKDSx" : "https://walla.my/v/qHDyuBysWqTrQLbIjFCD"} target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-7 py-3 text-base font-medium rounded-sm transition-all duration-200"
             style={{ background: C.accent, color: C.navy }}
             onMouseEnter={e => (e.currentTarget.style.background = C.accentLight)}
@@ -1152,7 +1152,7 @@ function FinalCTA() {
         <motion.div initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.2 }}
           className="flex justify-center">
-          <a href={lang === 'fr' ? "https://walla.my/v/IRvaXDzwyjpQ80jCRtSV" : "https://walla.my/survey/Z5EK7K3Kx5ukoOeZtzO0"} target="_blank" rel="noopener noreferrer"
+          <a href={lang === 'fr' ? "https://walla.my/v/iHsmF8Lwne87py6TKDSx" : "https://walla.my/v/qHDyuBysWqTrQLbIjFCD"} target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-3.5 text-sm font-medium rounded-sm transition-all"
             style={{ background: C.accent, color: C.navy }}
             onMouseEnter={e => (e.currentTarget.style.background = C.accentLight)}

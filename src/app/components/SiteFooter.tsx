@@ -15,8 +15,8 @@ const C = {
 };
 
 const CONTACT_FORM = {
-  en: "https://walla.my/survey/Z5EK7K3Kx5ukoOeZtzO0",
-  fr: "https://walla.my/v/IRvaXDzwyjpQ80jCRtSV",
+  en: "https://walla.my/v/qHDyuBysWqTrQLbIjFCD",
+  fr: "https://walla.my/v/iHsmF8Lwne87py6TKDSx",
 };
 
 function FooterLink({ href, children }: { href: string; children: React.ReactNode }) {
